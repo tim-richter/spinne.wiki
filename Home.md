@@ -1,5 +1,6 @@
 Welcome to the spinne wiki!
 
+```mermaid
 graph TD
     A[Start Traversing File] --> B{Is it a File?}
     B -- Yes --> C[Find React Components]
@@ -17,3 +18,4 @@ graph TD
     B -- No --> N[End]
     D -- No --> N
     H -- No --> N
+```
